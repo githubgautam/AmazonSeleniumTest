@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Amazon Selenium Test Suite" parallel="false" verbose="1">
+    
+    <parameter name="browser" value="chrome"/>
+    
+    <!-- Test Listeners for reporting -->
+    <listeners>
+        <listener class-name="org.testng.reporters.EmailableReporter"/>
+    </listeners>
+    
+    <!-- Smoke Tests - Quick validation -->
+    <test name="Smoke Tests" preserve-order="true">
+        <classes>
+            <class name="com.amazon.automation.tests.HomePageTest">
+                <methods>
+                    <include name="testHomePageLoads"/>
+                    <include name="testSearchBoxFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Functional Tests - Core functionality -->
+    <test name="Search Functionality Tests" preserve-order="true">
+        <classes>
+            <class name="com.amazon.automation.tests.SearchFunctionalityTest"/>
+        </classes>
+    </test>
+    
+    <!-- Product Details Tests -->
+    <test name="Product Details Tests" preserve-order="true">
+        <classes>
+            <class name="com.amazon.automation.tests.ProductDetailsTest"/>
+        </classes>
+    </test>
+    
+    <!-- Homepage Tests -->
+    <test name="Homepage Tests" preserve-order="true">
+        <classes>
+            <class name="com.amazon.automation.tests.HomePageTest"/>
+        </classes>
+    </test>
+    
+    <!-- Integration Tests - End-to-end scenarios -->
+    <test name="Integration Tests" preserve-order="true">
+        <classes>
+            <class name="com.amazon.automation.tests.IntegrationTest"/>
+        </classes>
+    </test>
+    
+</suite>

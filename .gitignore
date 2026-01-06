@@ -1,0 +1,28 @@
+# Ignore build outputs
+target/
+*.class
+
+# Ignore IDE specific files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore test outputs
+test-output/
+screenshots/
+
+# Ignore OS specific files
+.DS_Store
+Thumbs.db
+
+# Ignore Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
